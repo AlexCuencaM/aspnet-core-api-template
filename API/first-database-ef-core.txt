@@ -1,0 +1,1 @@
+Scaffold-DbContext 'Data Source=localhost;Initial Catalog=dbName;Integrated Security=false;user id=sqlUser;password=sqlPassword;MultipleActiveResultSets=True;TrustServerCertificate=True' Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models/PanaceaEntities -Namespace API.Models -Tables WeatherForecast  -ContextNamespace API.Models -ContextDir . -Context WeatherContext -Force
